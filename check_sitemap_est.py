@@ -1,6 +1,11 @@
 import urllib.request
 import re
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 def count_establishment_urls_in_sitemap(sitemap_url):
     req = urllib.request.Request(sitemap_url, headers={'User-Agent': 'Mozilla/5.0'})
     try:

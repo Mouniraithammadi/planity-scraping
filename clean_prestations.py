@@ -1,6 +1,11 @@
 import re
 from bs4 import BeautifulSoup
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 def extract_clean_prestations(html):
     soup = BeautifulSoup(html, 'html.parser')
     results = []

@@ -4,6 +4,11 @@ import re
 import json
 from bs4 import BeautifulSoup
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 HEADERS = {"User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36"}
 
 def extract_website_and_email(html, url):

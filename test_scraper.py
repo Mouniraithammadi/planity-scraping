@@ -5,6 +5,11 @@ import concurrent.futures
 import time
 from bs4 import BeautifulSoup
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 def get_establishment_urls():
     urls = []
     # Collect establishment URLs from Sitemap-8 and Sitemap-9

@@ -21,6 +21,11 @@ import argparse
 from pathlib import Path
 from bs4 import BeautifulSoup
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 # Ensure stdout supports unicode without crashing on Windows terminal
 sys.stdout.reconfigure(encoding='utf-8')
 

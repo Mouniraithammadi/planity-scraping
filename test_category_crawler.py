@@ -2,6 +2,11 @@ import urllib.request
 import json
 import re
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}
 
 url = 'https://www.planity.com/coiffeur/13080-aix-en-provence'

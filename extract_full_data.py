@@ -2,6 +2,11 @@ import re
 import json
 from bs4 import BeautifulSoup
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 with open("sample_establishment.html", "r", encoding="utf-8") as f:
     html = f.read()
 

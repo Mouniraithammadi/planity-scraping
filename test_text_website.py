@@ -2,6 +2,11 @@ import urllib.request
 import re
 from bs4 import BeautifulSoup
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 urls = [
     "https://www.planity.com/essentiel-coiffure-83400-hyeres",
     "https://www.planity.com/hotel-bastide-de-lourmarin-luberon-84160",

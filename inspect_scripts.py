@@ -2,6 +2,11 @@ import urllib.request
 import re
 from bs4 import BeautifulSoup
 
+import helpers.date_helper
+import helpers.file_helper
+import helpers.string_helper
+import helpers.validation_helper
+
 url = 'https://www.planity.com/adivinange-latelier-coiffure-trets-13530'
 headers = {'User-Agent': 'Mozilla/5.0 (Windows NT 10.0; Win64; x64)'}
 html = urllib.request.urlopen(urllib.request.Request(url, headers=headers)).read().decode('utf-8')
